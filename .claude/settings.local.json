@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(py *)",
+      "Bash(curl -s -X POST http://127.0.0.1:8001/api/generate-isdp-docx -H \"Content-Type: application/json\" -d \"{\\\\\"project_name\\\\\":\\\\\"TestProjekt\\\\\",\\\\\"draft_text\\\\\":\\\\\"**Kap. 1.1 – Zweck**\\\\\\\\n\\\\\\\\nDieses ISDP-Konzept beschreibt die Sicherheits- und Datenschutzanforderungen für das Testprojekt.\\\\\\\\n\\\\\\\\n**Kap. 2 – Ausgangslage**\\\\\\\\n\\\\\\\\n- Punkt A\\\\\\\\n- Punkt B\\\\\\\\n\\\\\\\\n| Aspekt | Wert |\\\\\\\\n|---|---|\\\\\\\\n| Foo | Bar |\\\\\\\\n\\\\\"}\" --output \"C:\\\\Users\\\\jerem\\\\Desktop\\\\test_isdp.docx\" -w \"HTTP:%{http_code} SIZE:%{size_download}\\\\n\")",
+      "Bash(curl *)",
+      "Bash(PYTHONIOENCODING=utf-8 py *)",
+      "Bash(python -m uvicorn main:app --host 127.0.0.1 --port 8000)",
+      "Bash(python -c \"import main; print\\('import ok'\\)\")",
+      "PowerShell($src = 'D:\\\\Neuer Laptop\\\\Daten\\\\Studium Wirtschaftsinformatik\\\\MSC\\\\Semester 2\\\\IBM Challenge\\\\ISDP Webseite\\\\ISDP_Website-main_new\\\\ISDP_Website-main'; $dst = 'D:\\\\Neuer Laptop\\\\Daten\\\\Studium Wirtschaftsinformatik\\\\MSC\\\\Semester 2\\\\IBM Challenge\\\\ISDP Webseite\\\\ISDP_Website_Final'; robocopy $src $dst /MIR /XD __pycache__ /NFL /NDL /NJH /NJS /NC /NS; Write-Output \\('EXIT=' + $LASTEXITCODE\\))",
+      "PowerShell(Get-ChildItem *)"
+    ]
+  }
+}
